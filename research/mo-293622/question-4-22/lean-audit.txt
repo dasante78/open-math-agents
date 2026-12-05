@@ -1,0 +1,5 @@
+'LiuBlocks.Power.pivot0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiuBlocks.Power.no_uniform_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiuBlocks.Power.repeated_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiuBlocks.Power.four_equal_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiuBlocks.agreesWithUpstream' depends on axioms: [propext, Classical.choice, Quot.sound]

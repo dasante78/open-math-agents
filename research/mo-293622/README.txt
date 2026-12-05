@@ -35,7 +35,7 @@ two finite questions. They do not decide whether an infinite sequence with
 the proposed property exists. Lean 4.33.1 has checked Liu3333.lean, including the bridge to the
 registered statement and the positive result with precisely propext,
 Classical.choice, and Quot.sound. The negative proof has passed the standalone
-certificate replay. Its end-to-end Lean audit is underway.
+certificate replay. Its end-to-end Lean 4.33.1 audit has now passed with precisely propext, Classical.choice, and Quot.sound. BlockNegative.lean is the self-contained, independently recompiled negative proof.
 
 To reproduce the positive audit, use the formal-conjectures dependency tree
 at revision 9097e2f90e66d2f6244209cb1c07f7120d17ec53. From this directory
@@ -45,4 +45,9 @@ LEAN_PATH and run
   lean -o Liu3333.olean Liu3333.lean
   lean AuditLiu.lean
 
-The classification/ directory contains stronger endpoint certificates and a proof covering all 16 four-block size tuples with entries in {2,3}.
+Further results
+---------------
+universal-final-block/ proves Prop(2,2,2,n) is false for every n.
+question-4-22/ proves no uniform length bound in Liu's Question 4.22 exists.
+classification/ settles all four-block tuples with sizes in {2,3}. Combined
+with the general construction, Prop(2,n,n,n) holds exactly when n >= 4.
