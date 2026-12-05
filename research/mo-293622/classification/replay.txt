@@ -1,0 +1,2 @@
+YES for (3,2,2,1). Replayed 3,893 labeled cubes.
+NO for (2,3,3,3). Reconstructed 657,801 clauses and checked 161,997 derivations using 221,752 original clauses.
