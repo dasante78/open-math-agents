@@ -51,3 +51,5 @@ universal-final-block/ proves Prop(2,2,2,n) is false for every n.
 question-4-22/ proves no uniform length bound in Liu's Question 4.22 exists.
 classification/ settles all four-block tuples with sizes in {2,3}. Combined
 with the general construction, Prop(2,n,n,n) holds exactly when n >= 4.
+polynomial/ gives a general explicit coloring, including five 3-point blocks and ten 4-point blocks.
+universal-224/ rules out every possible last block following (2,2,4).

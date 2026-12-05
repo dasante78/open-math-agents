@@ -1,0 +1,1 @@
+Verified 195,565 constraints, 22,928 input clauses used and 10,496 derived clauses. The final clause is empty.
