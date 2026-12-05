@@ -1,0 +1,3 @@
+accepted — kernel accepted; axioms within propext, Classical.choice, Quot.sound
+OMA_AUDIT_c37507b7aaf6102f4f9fba34e6c9e079
+'OMA.R_oeis_a325480_R1_H3_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]
