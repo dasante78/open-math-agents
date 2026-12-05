@@ -12,7 +12,9 @@ S-unit triples and two independent implementations. The full table conclusion
 has not been formalized in Lean. The included Lean proof reduces the
 registered upper-index branch to two precise smaller assertions. The official
 pinned checker accepted that reduction. Separate Lean files give elementary
-proofs at n=5 and n=6 and generic combinatorial lemmas. None assumes an unproved axiom.
+proofs for every n from 5 through 10 and generic combinatorial lemmas.
+For n=7 through 10, compile SieveTen, PeelTen, ScaledTen, ArithTen, then
+TenResults after the earlier SmoothFive dependencies. None assumes an unproved axiom.
 
 Argument for the registered cases
 
